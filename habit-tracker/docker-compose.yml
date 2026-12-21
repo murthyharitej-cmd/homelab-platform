@@ -18,7 +18,7 @@ services:
     environment:
       DATABASE_URL: postgresql+psycopg://habits:${DB_PASSWORD}@db:5432/habits
     ports:
-      - "8000:8000"
+      - "${BIND_ADDR:-127.0.0.1}:8000:8000"
     depends_on:
       db:
         condition: service_healthy
