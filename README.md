@@ -1,5 +1,7 @@
 # Homelab Platform
 
+![CI](https://github.com/murthyharitej-cmd/homelab-platform/actions/workflows/ci.yml/badge.svg)
+
 Self-hosted infrastructure on a repurposed Lenovo laptop (Intel i3-4030U, 8 GB RAM, 1 TB HDD), built to learn Linux, networking, security and DevOps.
 
 ## Architecture
@@ -12,6 +14,7 @@ Windows and Ubuntu Server dual-boot on one disk. The server runs headless and is
 - Docker Engine + Docker Compose
 - Tailscale for private remote access, with no open router ports
 - Uptime Kuma for monitoring
+- Habit tracker API (FastAPI + PostgreSQL) with unit tests and CI
 
 ## Security
 
@@ -26,8 +29,8 @@ Windows and Ubuntu Server dual-boot on one disk. The server runs headless and is
 - [x] Dual-boot install, SSH, Tailscale, Docker
 - [x] Firewall, Fail2ban, key-only SSH
 - [x] Uptime Kuma
-- [ ] Habit tracker app (API, database, tests)
-- [ ] CI/CD with GitHub Actions
+- [x] Habit tracker app (API, database, tests)
+- [X] CI/CD with GitHub Actions
 - [ ] Reverse proxy with HTTPS
 - [ ] Jellyfin and Immich
 - [ ] Prometheus and Grafana
