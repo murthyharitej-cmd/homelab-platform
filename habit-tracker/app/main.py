@@ -51,7 +51,7 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="Habit Tracker", lifespan=lifespan)
+app = FastAPI(title="Habit Trackerv2", lifespan=lifespan)
 
 
 def get_db():
